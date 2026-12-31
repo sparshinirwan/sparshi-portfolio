@@ -1,0 +1,565 @@
+{
+  "width": 472,
+  "height": 480,
+  "background": "#F7F4EE",
+  "poses": [
+    {
+      "id": 1,
+      "file": "/portrait-frames/pose/pose_001.jpg",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": 2,
+      "file": "/portrait-frames/pose/pose_002.jpg",
+      "x": 0.0296,
+      "y": -0.0033
+    },
+    {
+      "id": 3,
+      "file": "/portrait-frames/pose/pose_003.jpg",
+      "x": 0.0632,
+      "y": -0.0079
+    },
+    {
+      "id": 4,
+      "file": "/portrait-frames/pose/pose_004.jpg",
+      "x": 0.1001,
+      "y": -0.0136
+    },
+    {
+      "id": 5,
+      "file": "/portrait-frames/pose/pose_005.jpg",
+      "x": 0.14,
+      "y": -0.02
+    },
+    {
+      "id": 6,
+      "file": "/portrait-frames/pose/pose_006.jpg",
+      "x": 0.1846,
+      "y": -0.0272
+    },
+    {
+      "id": 7,
+      "file": "/portrait-frames/pose/pose_007.jpg",
+      "x": 0.2344,
+      "y": -0.0358
+    },
+    {
+      "id": 8,
+      "file": "/portrait-frames/pose/pose_008.jpg",
+      "x": 0.287,
+      "y": -0.0466
+    },
+    {
+      "id": 9,
+      "file": "/portrait-frames/pose/pose_009.jpg",
+      "x": 0.34,
+      "y": -0.06
+    },
+    {
+      "id": 10,
+      "file": "/portrait-frames/pose/pose_010.jpg",
+      "x": 0.3946,
+      "y": -0.0794
+    },
+    {
+      "id": 11,
+      "file": "/portrait-frames/pose/pose_011.jpg",
+      "x": 0.4514,
+      "y": -0.1067
+    },
+    {
+      "id": 12,
+      "file": "/portrait-frames/pose/pose_012.jpg",
+      "x": 0.5076,
+      "y": -0.1407
+    },
+    {
+      "id": 13,
+      "file": "/portrait-frames/pose/pose_013.jpg",
+      "x": 0.56,
+      "y": -0.18
+    },
+    {
+      "id": 14,
+      "file": "/portrait-frames/pose/pose_014.jpg",
+      "x": 0.6118,
+      "y": -0.2316
+    },
+    {
+      "id": 15,
+      "file": "/portrait-frames/pose/pose_015.jpg",
+      "x": 0.6635,
+      "y": -0.2986
+    },
+    {
+      "id": 16,
+      "file": "/portrait-frames/pose/pose_016.jpg",
+      "x": 0.7085,
+      "y": -0.3738
+    },
+    {
+      "id": 17,
+      "file": "/portrait-frames/pose/pose_017.jpg",
+      "x": 0.74,
+      "y": -0.45
+    },
+    {
+      "id": 18,
+      "file": "/portrait-frames/pose/pose_018.jpg",
+      "x": 0.762,
+      "y": -0.5361
+    },
+    {
+      "id": 19,
+      "file": "/portrait-frames/pose/pose_019.jpg",
+      "x": 0.7812,
+      "y": -0.6329
+    },
+    {
+      "id": 20,
+      "file": "/portrait-frames/pose/pose_020.jpg",
+      "x": 0.7948,
+      "y": -0.7208
+    },
+    {
+      "id": 21,
+      "file": "/portrait-frames/pose/pose_021.jpg",
+      "x": 0.8,
+      "y": -0.78
+    },
+    {
+      "id": 22,
+      "file": "/portrait-frames/pose/pose_022.jpg",
+      "x": 0.7983,
+      "y": -0.8172
+    },
+    {
+      "id": 23,
+      "file": "/portrait-frames/pose/pose_023.jpg",
+      "x": 0.7937,
+      "y": -0.8492
+    },
+    {
+      "id": 24,
+      "file": "/portrait-frames/pose/pose_024.jpg",
+      "x": 0.7873,
+      "y": -0.8716
+    },
+    {
+      "id": 25,
+      "file": "/portrait-frames/pose/pose_025.jpg",
+      "x": 0.78,
+      "y": -0.88
+    },
+    {
+      "id": 26,
+      "file": "/portrait-frames/pose/pose_026.jpg",
+      "x": 0.7664,
+      "y": -0.8668
+    },
+    {
+      "id": 27,
+      "file": "/portrait-frames/pose/pose_027.jpg",
+      "x": 0.7462,
+      "y": -0.8316
+    },
+    {
+      "id": 28,
+      "file": "/portrait-frames/pose/pose_028.jpg",
+      "x": 0.728,
+      "y": -0.7805
+    },
+    {
+      "id": 29,
+      "file": "/portrait-frames/pose/pose_029.jpg",
+      "x": 0.72,
+      "y": -0.72
+    },
+    {
+      "id": 30,
+      "file": "/portrait-frames/pose/pose_030.jpg",
+      "x": 0.7575,
+      "y": -0.6111
+    },
+    {
+      "id": 31,
+      "file": "/portrait-frames/pose/pose_031.jpg",
+      "x": 0.84,
+      "y": -0.4427
+    },
+    {
+      "id": 32,
+      "file": "/portrait-frames/pose/pose_032.jpg",
+      "x": 0.9225,
+      "y": -0.2629
+    },
+    {
+      "id": 33,
+      "file": "/portrait-frames/pose/pose_033.jpg",
+      "x": 0.96,
+      "y": -0.12
+    },
+    {
+      "id": 34,
+      "file": "/portrait-frames/pose/pose_034.jpg",
+      "x": 0.9251,
+      "y": -0.0208
+    },
+    {
+      "id": 35,
+      "file": "/portrait-frames/pose/pose_035.jpg",
+      "x": 0.8411,
+      "y": 0.0644
+    },
+    {
+      "id": 36,
+      "file": "/portrait-frames/pose/pose_036.jpg",
+      "x": 0.739,
+      "y": 0.1424
+    },
+    {
+      "id": 37,
+      "file": "/portrait-frames/pose/pose_037.jpg",
+      "x": 0.65,
+      "y": 0.22
+    },
+    {
+      "id": 38,
+      "file": "/portrait-frames/pose/pose_038.jpg",
+      "x": 0.5791,
+      "y": 0.2976
+    },
+    {
+      "id": 39,
+      "file": "/portrait-frames/pose/pose_039.jpg",
+      "x": 0.5107,
+      "y": 0.3723
+    },
+    {
+      "id": 40,
+      "file": "/portrait-frames/pose/pose_040.jpg",
+      "x": 0.4444,
+      "y": 0.4459
+    },
+    {
+      "id": 41,
+      "file": "/portrait-frames/pose/pose_041.jpg",
+      "x": 0.38,
+      "y": 0.52
+    },
+    {
+      "id": 42,
+      "file": "/portrait-frames/pose/pose_042.jpg",
+      "x": 0.3143,
+      "y": 0.5993
+    },
+    {
+      "id": 43,
+      "file": "/portrait-frames/pose/pose_043.jpg",
+      "x": 0.2482,
+      "y": 0.6814
+    },
+    {
+      "id": 44,
+      "file": "/portrait-frames/pose/pose_044.jpg",
+      "x": 0.1881,
+      "y": 0.7578
+    },
+    {
+      "id": 45,
+      "file": "/portrait-frames/pose/pose_045.jpg",
+      "x": 0.14,
+      "y": 0.82
+    },
+    {
+      "id": 46,
+      "file": "/portrait-frames/pose/pose_046.jpg",
+      "x": 0.1072,
+      "y": 0.8743
+    },
+    {
+      "id": 47,
+      "file": "/portrait-frames/pose/pose_047.jpg",
+      "x": 0.0827,
+      "y": 0.9261
+    },
+    {
+      "id": 48,
+      "file": "/portrait-frames/pose/pose_048.jpg",
+      "x": 0.0567,
+      "y": 0.9648
+    },
+    {
+      "id": 49,
+      "file": "/portrait-frames/pose/pose_049.jpg",
+      "x": 0.02,
+      "y": 0.98
+    },
+    {
+      "id": 50,
+      "file": "/portrait-frames/pose/pose_050.jpg",
+      "x": -0.042,
+      "y": 0.9512
+    },
+    {
+      "id": 51,
+      "file": "/portrait-frames/pose/pose_051.jpg",
+      "x": -0.1308,
+      "y": 0.8782
+    },
+    {
+      "id": 52,
+      "file": "/portrait-frames/pose/pose_052.jpg",
+      "x": -0.2367,
+      "y": 0.7811
+    },
+    {
+      "id": 53,
+      "file": "/portrait-frames/pose/pose_053.jpg",
+      "x": -0.35,
+      "y": 0.68
+    },
+    {
+      "id": 54,
+      "file": "/portrait-frames/pose/pose_054.jpg",
+      "x": -0.5061,
+      "y": 0.5591
+    },
+    {
+      "id": 55,
+      "file": "/portrait-frames/pose/pose_055.jpg",
+      "x": -0.7018,
+      "y": 0.409
+    },
+    {
+      "id": 56,
+      "file": "/portrait-frames/pose/pose_056.jpg",
+      "x": -0.8691,
+      "y": 0.2594
+    },
+    {
+      "id": 57,
+      "file": "/portrait-frames/pose/pose_057.jpg",
+      "x": -0.94,
+      "y": 0.14
+    },
+    {
+      "id": 58,
+      "file": "/portrait-frames/pose/pose_058.jpg",
+      "x": -0.9347,
+      "y": 0.0592
+    },
+    {
+      "id": 59,
+      "file": "/portrait-frames/pose/pose_059.jpg",
+      "x": -0.9209,
+      "y": -0.0053
+    },
+    {
+      "id": 60,
+      "file": "/portrait-frames/pose/pose_060.jpg",
+      "x": -0.9016,
+      "y": -0.0697
+    },
+    {
+      "id": 61,
+      "file": "/portrait-frames/pose/pose_061.jpg",
+      "x": -0.88,
+      "y": -0.15
+    },
+    {
+      "id": 62,
+      "file": "/portrait-frames/pose/pose_062.jpg",
+      "x": -0.8529,
+      "y": -0.2719
+    },
+    {
+      "id": 63,
+      "file": "/portrait-frames/pose/pose_063.jpg",
+      "x": -0.8163,
+      "y": -0.4256
+    },
+    {
+      "id": 64,
+      "file": "/portrait-frames/pose/pose_064.jpg",
+      "x": -0.7715,
+      "y": -0.5739
+    },
+    {
+      "id": 65,
+      "file": "/portrait-frames/pose/pose_065.jpg",
+      "x": -0.72,
+      "y": -0.68
+    },
+    {
+      "id": 66,
+      "file": "/portrait-frames/pose/pose_066.jpg",
+      "x": -0.6531,
+      "y": -0.7458
+    },
+    {
+      "id": 67,
+      "file": "/portrait-frames/pose/pose_067.jpg",
+      "x": -0.5677,
+      "y": -0.7996
+    },
+    {
+      "id": 68,
+      "file": "/portrait-frames/pose/pose_068.jpg",
+      "x": -0.4734,
+      "y": -0.8436
+    },
+    {
+      "id": 69,
+      "file": "/portrait-frames/pose/pose_069.jpg",
+      "x": -0.38,
+      "y": -0.88
+    },
+    {
+      "id": 70,
+      "file": "/portrait-frames/pose/pose_070.jpg",
+      "x": -0.2864,
+      "y": -0.9144
+    },
+    {
+      "id": 71,
+      "file": "/portrait-frames/pose/pose_071.jpg",
+      "x": -0.1886,
+      "y": -0.9467
+    },
+    {
+      "id": 72,
+      "file": "/portrait-frames/pose/pose_072.jpg",
+      "x": -0.0914,
+      "y": -0.9706
+    },
+    {
+      "id": 73,
+      "file": "/portrait-frames/pose/pose_073.jpg",
+      "x": 0.0,
+      "y": -0.98
+    },
+    {
+      "id": 74,
+      "file": "/portrait-frames/pose/pose_074.jpg",
+      "x": 0.086,
+      "y": -0.9501
+    },
+    {
+      "id": 75,
+      "file": "/portrait-frames/pose/pose_075.jpg",
+      "x": 0.1691,
+      "y": -0.8754
+    },
+    {
+      "id": 76,
+      "file": "/portrait-frames/pose/pose_076.jpg",
+      "x": 0.2477,
+      "y": -0.7779
+    },
+    {
+      "id": 77,
+      "file": "/portrait-frames/pose/pose_077.jpg",
+      "x": 0.32,
+      "y": -0.68
+    },
+    {
+      "id": 78,
+      "file": "/portrait-frames/pose/pose_078.jpg",
+      "x": 0.3961,
+      "y": -0.5682
+    },
+    {
+      "id": 79,
+      "file": "/portrait-frames/pose/pose_079.jpg",
+      "x": 0.4743,
+      "y": -0.4343
+    },
+    {
+      "id": 80,
+      "file": "/portrait-frames/pose/pose_080.jpg",
+      "x": 0.5354,
+      "y": -0.3082
+    },
+    {
+      "id": 81,
+      "file": "/portrait-frames/pose/pose_081.jpg",
+      "x": 0.56,
+      "y": -0.22
+    },
+    {
+      "id": 82,
+      "file": "/portrait-frames/pose/pose_082.jpg",
+      "x": 0.5412,
+      "y": -0.1657
+    },
+    {
+      "id": 83,
+      "file": "/portrait-frames/pose/pose_083.jpg",
+      "x": 0.4948,
+      "y": -0.1212
+    },
+    {
+      "id": 84,
+      "file": "/portrait-frames/pose/pose_084.jpg",
+      "x": 0.436,
+      "y": -0.0861
+    },
+    {
+      "id": 85,
+      "file": "/portrait-frames/pose/pose_085.jpg",
+      "x": 0.38,
+      "y": -0.06
+    },
+    {
+      "id": 86,
+      "file": "/portrait-frames/pose/pose_086.jpg",
+      "x": 0.3265,
+      "y": -0.0384
+    },
+    {
+      "id": 87,
+      "file": "/portrait-frames/pose/pose_087.jpg",
+      "x": 0.2684,
+      "y": -0.0191
+    },
+    {
+      "id": 88,
+      "file": "/portrait-frames/pose/pose_088.jpg",
+      "x": 0.2111,
+      "y": -0.0053
+    },
+    {
+      "id": 89,
+      "file": "/portrait-frames/pose/pose_089.jpg",
+      "x": 0.16,
+      "y": 0.0
+    },
+    {
+      "id": 90,
+      "file": "/portrait-frames/pose/pose_090.jpg",
+      "x": 0.115,
+      "y": 0.0
+    },
+    {
+      "id": 91,
+      "file": "/portrait-frames/pose/pose_091.jpg",
+      "x": 0.0731,
+      "y": 0.0
+    },
+    {
+      "id": 92,
+      "file": "/portrait-frames/pose/pose_092.jpg",
+      "x": 0.0346,
+      "y": 0.0
+    },
+    {
+      "id": 93,
+      "file": "/portrait-frames/pose/pose_093.jpg",
+      "x": 0.0,
+      "y": 0.0
+    }
+  ]
+}
